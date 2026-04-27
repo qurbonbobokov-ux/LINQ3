@@ -1,0 +1,14 @@
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/bin/Debug/net10.0/Home
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/bin/Debug/net10.0/Home.deps.json
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/bin/Debug/net10.0/Home.runtimeconfig.json
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/bin/Debug/net10.0/Home.dll
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/bin/Debug/net10.0/Home.pdb
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.AssemblyInfoInputs.cache
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.AssemblyInfo.cs
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.dll
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/refint/Home.dll
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.pdb
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/Home.genruntimeconfig.cache
+/Users/user/Desktop/DOTNET/Z. EF CORE/DAY9/LINQ3/Home/obj/Debug/net10.0/ref/Home.dll

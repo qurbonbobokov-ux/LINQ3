@@ -1,0 +1,34 @@
+using System.Xml.Linq;
+var doc = new XDocument(
+    new XElement("employees",
+        new XElement("employee",
+            new XAttribute("id", 1),
+            new XAttribute("name", "Ali"),
+            new XAttribute("position", "Developer")),
+        new XElement("employee",
+            new XAttribute("id", 2),
+            new XAttribute("name", "Sara"),
+            new XAttribute("position", "Manager"))
+    )
+);
+
+doc.Save("employees.xml");
+
+var doc = XDocument.Load("employees.xml");
+
+doc.Root.Add(
+    new XElement("employee",
+        new XAttribute("id", 3),
+        new XAttribute("name", "John"),
+        new XAttribute("position", "Tester"))
+);
+
+var emp = doc.Root.Elements("employee")
+    .FirstOrDefault(e => (int)e.Attribute("id") == 1);
+
+if (emp != null)
+{
+    emp.SetAttributeValue("position", "Senior Developer");
+}
+
+doc.Save("employees.xml");

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<employees>
+  <employee id="1" name="Ali" position="Senior Developer" />
+  <employee id="2" name="Sara" position="Manager" />
+  <employee id="3" name="John" position="Tester" />
+</employees>
